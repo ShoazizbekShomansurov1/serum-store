@@ -59,7 +59,7 @@ function renderProducts(filter = "all") {
   select("products").innerHTML = list.map((item, index) => `
       <article class="product" style="--delay:${index * 45}ms">
         <button type="button" class="product-visual" data-detail="${item.id}" aria-label="View ${item.title}">
-          <img src="${item.image}" alt="" width="600" height="690" loading="lazy" decoding="async">
+          <img src="${item.image}" alt="" width="600" height="690" loading="lazy" fetchpriority="low" decoding="async">
           <span class="tag">${item.tag}</span>
         </button>
         <div class="product-info">
