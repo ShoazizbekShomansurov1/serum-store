@@ -179,4 +179,4 @@ document.addEventListener("click", (event) => {
 
 renderProducts();
 renderBag();
-document.querySelectorAll(".section-top, .chapter-inner").forEach((item) => reveal?.observe(item));
+document.querySelectorAll(".section-top, .chapter-inner, .guide-card, .feature-copy, .journal-copy, .demo-inner").forEach((item) => reveal?.observe(item));

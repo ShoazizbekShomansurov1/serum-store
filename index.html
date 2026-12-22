@@ -7,16 +7,16 @@
   <meta name="description" content="Serum.store: an independent sportswear storefront demo for Telegram.">
   <title>Serum.store — Motion / 01</title>
   <link rel="preload" href="assets/hero.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="store.css">
+  <link rel="stylesheet" href="store.css?v=fieldnotes02">
   <script async id="telegram-sdk" src="https://telegram.org/js/telegram-web-app.js"></script>
-  <script defer src="store.js"></script>
+  <script defer src="store.js?v=fieldnotes02"></script>
 </head>
 <body>
   <a class="skip" href="#collection">Skip to collection</a>
   <header class="masthead">
     <div class="shell header-inner">
       <a class="wordmark" href="#top" aria-label="Serum.store home">serum<span>.store</span><i aria-hidden="true"></i></a>
-      <nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#story">The story</a></nav>
+      <nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#gear-guide">Gear guide</a><a href="#journal">Field notes</a></nav>
       <button type="button" class="bag-trigger" id="open-bag" aria-haspopup="dialog">
         <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
         <span class="bag-label">Bag</span><span class="count" id="bag-count">0</span>
@@ -62,6 +62,40 @@
       <noscript><p>This demo needs JavaScript to show the collection.</p></noscript>
     </section>
 
+    <section class="shell long-section category-section" id="gear-guide" aria-labelledby="guide-title">
+      <div class="section-top">
+        <div><p class="overline accent"><span class="signal"></span> THE GEAR GUIDE / 01–03</p><h2 id="guide-title">FIND YOUR PACE.</h2></div>
+        <p class="section-description">Three ways in. Pick a category to jump straight to it.</p>
+      </div>
+      <div class="guide-grid">
+        <a class="guide-card guide-card-red" href="#collection" data-collection="footwear">
+          <img src="assets/shoe.webp" alt="" loading="lazy" decoding="async" width="740" height="740">
+          <span class="guide-index">01 / THE FIRST STEP</span><span class="guide-label">Footwear <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+        </a>
+        <a class="guide-card" href="#collection" data-collection="apparel">
+          <img src="assets/field-stairs.webp" alt="" loading="lazy" decoding="async" width="690" height="920">
+          <span class="guide-index">02 / EASY LAYERS</span><span class="guide-label">Apparel <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+        </a>
+        <a class="guide-card" href="#collection" data-collection="essentials">
+          <img src="assets/pack.webp" alt="" loading="lazy" decoding="async" width="600" height="690">
+          <span class="guide-index">03 / THE DAILY CARRY</span><span class="guide-label">Essentials <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="feature shell" aria-labelledby="feature-title">
+      <div class="feature-photo">
+        <img src="assets/track-laces.webp" alt="A runner lacing red sneakers next to a track" loading="lazy" decoding="async" width="690" height="920">
+        <span class="feature-image-label">SERUM SPORT STUDIO / FIG. B</span>
+      </div>
+      <div class="feature-copy">
+        <p class="overline"><span class="signal"></span> DESIGN SPOTLIGHT / 001</p>
+        <h2 id="feature-title">LACE UP.<br>HEAD OUT.</h2>
+        <p>A low-top profile, vermilion mesh and an off-white sole. One sharp hit of color for an otherwise simple kit.</p>
+        <button class="pill pill-white" type="button" data-detail="classic">Meet the Classic Sneakers <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M5 3h8v8"/></svg></button>
+      </div>
+    </section>
+
     <section class="chapter" id="story" aria-labelledby="story-title">
       <div class="shell chapter-inner">
         <div>
@@ -83,6 +117,39 @@
           </svg>
           <b>01</b>
           <span>FIG. A &nbsp; / &nbsp; THE CITY CIRCUIT</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell long-section journal" id="journal" aria-labelledby="journal-title">
+      <div class="journal-visual">
+        <img src="assets/field-stairs.webp" alt="An athlete walking up concrete stadium steps" loading="lazy" decoding="async" width="690" height="920">
+        <span>07:10 &nbsp; / &nbsp; CONCRETE STUDIES</span>
+      </div>
+      <div class="journal-copy">
+        <p class="overline accent"><span class="signal"></span> FIELD NOTES / 002</p>
+        <h2 id="journal-title">BETWEEN<br>THE MILES.</h2>
+        <p class="journal-intro">Not every day starts at a track. Some start on the stairs, on the way to class, or halfway through a coffee.</p>
+        <ol class="day-plan">
+          <li><b>01</b><div><strong>Before the rush</strong><p>Start with a simple layer: a white tee you don’t have to think about.</p></div></li>
+          <li><b>02</b><div><strong>Out the door</strong><p>Pack what you need, leave the rest and take the long way if you have time.</p></div></li>
+          <li><b>03</b><div><strong>Switch off</strong><p>Trade the pavement for a quiet minute and something warm.</p></div></li>
+        </ol>
+        <a class="pill pill-dark" href="#collection" data-collection="essentials">Explore everyday essentials <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-labelledby="demo-title">
+      <div class="shell demo-inner">
+        <div>
+          <p class="overline accent"><span class="signal"></span> SERUM / THE FINE PRINT</p>
+          <h2 id="demo-title">GOOD TO<br>KNOW.</h2>
+          <p>A storefront concept, built to explore in Telegram.</p>
+        </div>
+        <div class="demo-accordion">
+          <details><summary>Can I place an order?</summary><p>No. This is a frontend demo. The checkout button previews the flow and never sends an order or collects payment.</p></details>
+          <details><summary>Does the bag remember my items?</summary><p>When your browser or Telegram allows local storage, the bag stays on this device after you close the page. It does not sync across devices.</p></details>
+          <details><summary>Do I need Telegram to open it?</summary><p>No. The storefront also works in a web browser. In Telegram it uses the Mini App frame and native back button on supported versions.</p></details>
         </div>
       </div>
     </section>
